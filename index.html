@@ -3,129 +3,203 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#10251d">
-  <meta name="description" content="Natal Vegas Vigilância: proteja sua casa, comércio e empresa com câmeras, alarmes e rastreamento. Solicite seu orçamento pelo WhatsApp.">
-  <title>Natal Vegas | Segurança é o melhor presente</title>
+  <meta name="theme-color" content="#04060b">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Natal Vegas Vigilância e Segurança: câmeras, alarme monitorado e rastreamento GPS com instalação profissional. Solicite seu orçamento pelo WhatsApp.">
+  <title>Natal Vegas</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,500;0,600;0,700;1,600;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="top-strip">🎄 <span>ESPECIAL DE NATAL VEGAS</span> · Mais proteção para quem você ama</div>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <div class="top-strip"><span class="strip-dot"></span> ESPECIAL DE NATAL VEGAS <i>·</i> <span class="strip-hide">Mais proteção para quem você ama</span></div>
 
   <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="Vegas Vigilância - início">
-      <span class="brand-mark">V</span>
-      <span>VEGAS <small>VIGILÂNCIA E SEGURANÇA</small></span>
+    <a class="brand" href="#inicio" aria-label="Vegas Vigilância e Segurança - início">
+      <img src="assets/vegas-wordmark.png" alt="Vegas Vigilância e Segurança" width="150" height="38">
     </a>
-    <nav>
+    <nav id="nav">
       <a href="#solucoes">Soluções</a>
       <a href="#como-funciona">Como funciona</a>
       <a href="#orcamento">Orçamento</a>
     </nav>
     <a class="header-cta" href="#orcamento">Quero uma cotação <span>↗</span></a>
-    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
   </header>
 
   <main>
+    <!-- HERO -->
     <section class="hero" id="inicio">
-      <div class="hero-glow"></div>
-      <div class="hero-content">
-        <div class="eyebrow"><span class="sparkle">✦</span> O PRESENTE DESTE NATAL É PROTEÇÃO</div>
-        <h1>Um Natal mais<br><em>seguro</em> começa aqui.</h1>
-        <p class="hero-copy">Cuide do que realmente importa. Conte com a tecnologia e a instalação profissional da Vegas para proteger sua casa, seu negócio e sua família.</p>
-        <div class="hero-actions">
-          <a class="btn btn-gold" href="#orcamento">Montar meu orçamento <span>→</span></a>
-          <a class="text-link" href="#solucoes">Conhecer soluções <span>↓</span></a>
+      <div class="lights" id="lights" aria-hidden="true"></div>
+      <img class="hero-shield" src="assets/vegas-escudo.png" alt="" aria-hidden="true">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="spark">✦</span> O PRESENTE DESTE NATAL É PROTEÇÃO</div>
+          <h1>Um Natal <em>mais seguro</em> começa aqui.</h1>
+          <p class="hero-copy">Câmeras, alarme monitorado e rastreamento GPS com instalação profissional Vegas. Proteja quem você ama e tudo o que você conquistou.</p>
+          <div class="hero-actions">
+            <a class="btn btn-red" href="#orcamento">Montar meu orçamento <span>→</span></a>
+            <a class="btn btn-ghost" href="#solucoes">Ver soluções <span>↓</span></a>
+          </div>
+          <div class="countdown" id="countdown" aria-live="off">
+            <span class="cd-label">Contagem para o Natal</span>
+            <div class="cd-boxes">
+              <div><b id="cdD">00</b><small>dias</small></div>
+              <div><b id="cdH">00</b><small>horas</small></div>
+              <div><b id="cdM">00</b><small>min</small></div>
+              <div><b id="cdS">00</b><small>seg</small></div>
+            </div>
+          </div>
         </div>
-        <div class="hero-proof">
-          <span class="proof-icon">✓</span>
-          <span><strong>Atendimento especializado</strong><small>Do planejamento ao suporte pós-instalação</small></span>
+
+        <div class="hero-art">
+          <div class="hero-frame">
+            <img src="assets/hero-predio.jpg" alt="Prédio corporativo monitorado por câmera Vegas à noite" width="687" height="800">
+            <div class="frame-shade"></div>
+          </div>
+          <div class="glass-card gc-a"><span class="gc-ico">◉</span><span><b>Monitoramento 24h</b><small>Central Vegas sempre atenta</small></span></div>
+          <div class="glass-card gc-b"><span class="gc-ico">✓</span><span><b>Instalação profissional</b><small>Do projeto ao suporte</small></span></div>
+          <div class="ornament orn-1"></div><div class="ornament orn-2"></div>
         </div>
       </div>
-      <div class="hero-art" aria-label="Ilustração natalina de segurança">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="star star-a">✦</div><div class="star star-b">✧</div><div class="star star-c">✦</div>
-        <div class="christmas-tree">
-          <div class="tree-layer layer-one"></div><div class="tree-layer layer-two"></div><div class="tree-layer layer-three"></div>
-          <div class="tree-trunk"></div><i class="ornament o1"></i><i class="ornament o2"></i><i class="ornament o3"></i><i class="ornament o4"></i>
-          <div class="tree-star">★</div>
-        </div>
-        <div class="shield-card"><span class="shield">✓</span><span><b>Vegas Protege</b><small>Segurança e tranquilidade</small></span></div>
-        <div class="camera-card"><span class="camera-icon">◉</span><span><b>Monitoramento</b><small>Proteção inteligente</small></span></div>
+    </section>
+
+    <!-- FAIXA -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Segurança em primeiro lugar</span><i>✦</i><span>Monitoramento 24 horas</span><i>✦</i><span>Suporte especializado</span><i>✦</i><span>Parceria de verdade</span><i>✦</i><span>Proteção inteligente para o que é importante</span><i>✦</i>
+        <span>Segurança em primeiro lugar</span><i>✦</i><span>Monitoramento 24 horas</span><i>✦</i><span>Suporte especializado</span><i>✦</i><span>Parceria de verdade</span><i>✦</i><span>Proteção inteligente para o que é importante</span><i>✦</i>
       </div>
-      <div class="hero-bottom"><span>VOLTA REDONDA E REGIÃO</span><span class="bottom-line"></span><span>SEGURANÇA PARA SEU PATRIMÔNIO</span></div>
-    </section>
+    </div>
 
-    <section class="benefit-bar">
-      <div><span>◈</span><b>Equipe especializada</b></div>
-      <div><span>⌁</span><b>Tecnologia de ponta</b></div>
-      <div><span>♡</span><b>Mais tranquilidade</b></div>
-      <div><span>✧</span><b>Suporte Vegas</b></div>
-    </section>
-
+    <!-- PRODUTOS -->
     <section class="section solutions" id="solucoes">
       <div class="section-heading">
-        <div class="eyebrow dark-eyebrow">ESCOLHA SUA PROTEÇÃO</div>
-        <h2>Presentes que protegem<br><em>o ano inteiro.</em></h2>
-        <p>Soluções de segurança para residências, comércios, empresas e frotas.</p>
+        <div class="eyebrow">ESCOLHA SUA PROTEÇÃO</div>
+        <h2>Presentes que protegem <em>o ano inteiro.</em></h2>
+        <p>Soluções para residências, comércios, empresas e frotas, com a instalação e o suporte da equipe Vegas.</p>
       </div>
 
       <div class="product-grid">
-        <article class="product-card featured">
-          <div class="product-visual camera-visual"><span class="visual-tag">CÂMERA WI-FI</span><div class="camera-drawing"><div class="cam-head"></div><div class="cam-lens"></div><div class="cam-body"></div><div class="cam-base"></div></div></div>
-          <div class="product-info"><div class="product-type">AMBIENTES INTERNOS</div><h3>Câmera Tapo C200</h3><p>Giro 360°, detecção de movimento, visão noturna e acesso pelo aplicativo.</p><div class="price">R$ 39,90 <small>/mês</small></div><a class="product-link" href="#orcamento" data-select="c200">Quero essa solução <span>→</span></a></div>
+        <article class="card c3">
+          <div class="snowcap"></div>
+          <div class="plate"><span class="tag">CÂMERA WI-FI</span><img src="assets/tapo-c200.jpg" alt="Câmera Wi-Fi Tapo C200" loading="lazy" width="450" height="450"></div>
+          <div class="card-body">
+            <div class="kicker">AMBIENTES INTERNOS</div>
+            <h3>Câmera Tapo C200</h3>
+            <p>Giro 360°, detecção de movimento, visão noturna e acesso pelo aplicativo.</p>
+            <div class="price"><b>R$ 39,90</b><small>/mês</small></div>
+            <a class="card-link" href="#orcamento" data-select="c200">Quero essa solução <span>→</span></a>
+          </div>
         </article>
-        <article class="product-card">
-          <div class="product-visual outdoor-visual"><span class="visual-tag">CÂMERA EXTERNA</span><div class="outdoor-cam"><div class="outdoor-lens"></div><div class="outdoor-arm"></div></div></div>
-          <div class="product-info"><div class="product-type">ÁREAS EXTERNAS</div><h3>Câmera Tapo C500</h3><p>Resistente a chuva e sol, visão noturna colorida, detecção de pessoa e sirene integrada.</p><div class="price">R$ 59,90 <small>/mês</small></div><a class="product-link" href="#orcamento" data-select="c500">Quero essa solução <span>→</span></a></div>
+
+        <article class="card c3">
+          <div class="snowcap"></div>
+          <div class="plate"><span class="tag">CÂMERA EXTERNA</span><img src="assets/tapo-c500.jpg" alt="Câmera externa Tapo C500" loading="lazy" width="700" height="700"></div>
+          <div class="card-body">
+            <div class="kicker">ÁREAS EXTERNAS</div>
+            <h3>Câmera Tapo C500</h3>
+            <p>Resistente a chuva e sol, visão noturna colorida, detecção de pessoa e sirene integrada.</p>
+            <div class="price"><b>R$ 59,90</b><small>/mês</small></div>
+            <a class="card-link" href="#orcamento" data-select="c500">Quero essa solução <span>→</span></a>
+          </div>
         </article>
-        <article class="product-card">
-          <div class="product-visual cftv-visual"><span class="visual-tag">SISTEMA CFTV</span><div class="monitor"><div class="monitor-screen"><i></i><i></i><i></i><i></i></div><div class="monitor-neck"></div></div></div>
-          <div class="product-info"><div class="product-type">PROTEÇÃO COMPLETA</div><h3>Kit de câmeras com DVR</h3><p>Sistema Hikvision com câmeras bullet e dome HD para seu imóvel ou empresa.</p><div class="price-options"><span>4 câmeras <b>R$ 189,90/mês</b></span><span>8 câmeras <b>R$ 289,90/mês</b></span><span>16 câmeras <b>R$ 389,90/mês</b></span></div><a class="product-link" href="#orcamento" data-select="kit4">Escolher meu kit <span>→</span></a></div>
+
+        <article class="card c3">
+          <div class="snowcap"></div>
+          <div class="plate"><span class="tag">SISTEMA CFTV</span><img src="assets/kit-cftv.jpg" alt="Kit de câmeras Hikvision com DVR" loading="lazy" width="450" height="450"></div>
+          <div class="card-body">
+            <div class="kicker">PROTEÇÃO COMPLETA</div>
+            <h3>Kit de câmeras com DVR</h3>
+            <p>Sistema Hikvision com câmeras bullet e dome HD para seu imóvel ou empresa.</p>
+            <ul class="price-list">
+              <li><span>4 câmeras</span><b>R$ 189,90<small>/mês</small></b></li>
+              <li><span>8 câmeras</span><b>R$ 289,90<small>/mês</small></b></li>
+              <li><span>16 câmeras</span><b>R$ 389,90<small>/mês</small></b></li>
+            </ul>
+            <a class="card-link" href="#orcamento" data-select="kit4">Escolher meu kit <span>→</span></a>
+          </div>
         </article>
-        <article class="product-card">
-          <div class="product-visual alarm-visual"><span class="visual-tag">ALARME MONITORADO</span><div class="alarm-drawing"><div class="alarm-light"></div><div class="alarm-lines"></div><span>VEGAS</span></div></div>
-          <div class="product-info"><div class="product-type">MONITORAMENTO</div><h3>Kit Alarme Vegas</h3><p>Central, teclado, bateria, sirene e 3 sensores inclusos, com monitoramento da nossa central.</p><div class="price">R$ 189,90 <small>/mês</small></div><p class="micro-note">Sensor extra: R$ 10,00/mês por unidade.</p><a class="product-link" href="#orcamento" data-select="alarme">Quero proteger meu espaço <span>→</span></a></div>
+
+        <article class="card c4 wide">
+          <div class="snowcap"></div>
+          <div class="plate"><span class="tag">ALARME MONITORADO</span><img src="assets/kit-alarme.jpg" alt="Kit Alarme Vegas com central, teclado, sensores e sirene" loading="lazy" width="886" height="908"></div>
+          <div class="card-body">
+            <div class="kicker">MONITORAMENTO</div>
+            <h3>Kit Alarme Vegas</h3>
+            <p>Central, teclado, bateria, sirene e 3 sensores inclusos, com monitoramento da nossa central.</p>
+            <div class="price"><b>R$ 189,90</b><small>/mês</small></div>
+            <p class="micro">Sensor extra: R$ 10,00/mês por unidade.</p>
+            <a class="card-link" href="#orcamento" data-select="alarme">Quero proteger meu espaço <span>→</span></a>
+          </div>
         </article>
-        <article class="product-card wide-card">
-          <div class="product-visual tracker-visual"><span class="visual-tag">RASTREAMENTO GPS</span><div class="pin">⌖</div><div class="road"></div></div>
-          <div class="product-info"><div class="product-type">PROTEÇÃO VEICULAR</div><h3>Rastreador veicular GPS</h3><p>Localização em tempo real pelo celular para carros, motos, caminhões e embarcações. Instalação disponível para Pessoa Jurídica (CNPJ). Condições especiais para frotas.</p><div class="price">R$ 79,90 <small>/mês</small></div><a class="product-link" href="#orcamento" data-select="gps">Consultar para minha frota <span>→</span></a></div>
+
+        <article class="card c2 wide">
+          <div class="snowcap"></div>
+          <div class="plate"><span class="tag">RASTREAMENTO GPS</span><img src="assets/rastreador-gps.jpg" alt="Rastreador veicular GPS com aplicativo de localização" loading="lazy" width="466" height="432"></div>
+          <div class="card-body">
+            <div class="kicker">PROTEÇÃO VEICULAR</div>
+            <h3>Rastreador veicular GPS</h3>
+            <p>Localização em tempo real pelo celular para carros, motos, caminhões e embarcações. Instalação disponível para Pessoa Jurídica (CNPJ). Condições especiais para frotas.</p>
+            <div class="price"><b>R$ 79,90</b><small>/mês</small></div>
+            <a class="card-link" href="#orcamento" data-select="gps">Consultar para minha frota <span>→</span></a>
+          </div>
         </article>
       </div>
       <p class="pricing-note">*Valores mensais apresentados conforme cada solução. Cabeamento é calculado pela metragem real utilizada e cobrado separadamente. Consulte condições, disponibilidade e detalhes com nossa equipe.</p>
     </section>
 
-    <section class="christmas-banner">
-      <div class="banner-snow">✦　·　✧　　·　✦　　✧</div>
-      <div><div class="eyebrow">NESTE NATAL, PRESENTEIE COM TRANQUILIDADE</div><h2>Seu patrimônio merece<br>um cuidado especial.</h2><p>Fale com a Vegas e encontre a solução certa para sua necessidade.</p></div>
-      <a class="btn btn-light" href="#orcamento">Solicitar orçamento <span>→</span></a>
-      <span class="banner-ornament">✳</span>
+    <!-- BANNER PRESENTE -->
+    <section class="gift-banner">
+            <img class="gift-shield" src="assets/vegas-escudo.png" alt="Escudo Vegas Vigilância e Segurança" loading="lazy" width="768" height="768">
+      <div class="gift-text">
+        <div class="eyebrow">NESTE NATAL, PRESENTEIE COM TRANQUILIDADE</div>
+        <h2>Seu patrimônio merece <em>um cuidado especial.</em></h2>
+        <p>Fale com a Vegas e encontre a solução certa para sua casa, seu comércio ou sua empresa.</p>
+        <a class="btn btn-red" href="#orcamento">Solicitar orçamento <span>→</span></a>
+      </div>
+      <div class="ribbon" aria-hidden="true"></div>
     </section>
 
+    <!-- COMO FUNCIONA -->
     <section class="section process" id="como-funciona">
-      <div class="section-heading">
-        <div class="eyebrow dark-eyebrow">SIMPLES ASSIM</div>
-        <h2>Da escolha à instalação,<br><em>a Vegas cuida de tudo.</em></h2>
-      </div>
-      <div class="steps">
-        <div class="step"><span class="step-number">01</span><div class="step-icon">▤</div><h3>Orçamento</h3><p>Conte o que você precisa e receba uma proposta sem compromisso.</p></div>
-        <div class="step"><span class="step-number">02</span><div class="step-icon">⌖</div><h3>Visita técnica</h3><p>Avaliamos o local e definimos os melhores pontos de instalação.</p></div>
-        <div class="step"><span class="step-number">03</span><div class="step-icon">⚙</div><h3>Instalação</h3><p>Nossa equipe instala, configura e testa o sistema com você.</p></div>
-        <div class="step"><span class="step-number">04</span><div class="step-icon">♡</div><h3>Suporte</h3><p>Você conta com acompanhamento e atendimento após a instalação.</p></div>
+      <div class="process-grid">
+        <div class="video-wrap">
+          <video src="assets/vegon.mp4" poster="assets/vegon-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Agente de segurança Vegas fazendo sinal de positivo"></video>
+          <div class="video-edge"></div>
+          <span class="video-badge">VEGAS PROTEGE</span>
+        </div>
+        <div class="process-side">
+          <div class="section-heading left">
+            <div class="eyebrow">SIMPLES ASSIM</div>
+            <h2>Da escolha à instalação, <em>a Vegas cuida de tudo.</em></h2>
+          </div>
+          <ol class="steps">
+            <li><span class="step-n">01</span><div><h3>Orçamento</h3><p>Conte o que você precisa e receba uma proposta sem compromisso.</p></div></li>
+            <li><span class="step-n">02</span><div><h3>Visita técnica</h3><p>Avaliamos o local e definimos os melhores pontos de instalação.</p></div></li>
+            <li><span class="step-n">03</span><div><h3>Instalação</h3><p>Nossa equipe instala, configura e testa o sistema com você.</p></div></li>
+            <li><span class="step-n">04</span><div><h3>Suporte</h3><p>Você conta com acompanhamento e atendimento após a instalação.</p></div></li>
+          </ol>
+        </div>
       </div>
     </section>
 
+    <!-- ORÇAMENTO -->
     <section class="quote-section" id="orcamento">
       <div class="quote-intro">
         <div class="eyebrow">VAMOS COMEÇAR?</div>
-        <h2>Monte seu plano<br>de <em>proteção.</em></h2>
+        <h2>Monte seu plano de <em>proteção.</em></h2>
         <p>Selecione os produtos, informe seus dados e envie sua solicitação diretamente para nossa equipe pelo WhatsApp.</p>
-        <div class="quote-assurance"><span>✓</span> Orçamento sem compromisso</div>
-        <div class="quote-assurance"><span>✓</span> Atendimento Vegas</div>
+        <div class="assure"><span>✓</span> Orçamento sem compromisso</div>
+        <div class="assure"><span>✓</span> Atendimento Vegas</div>
+        <div class="assure"><span>✓</span> Instalação profissional</div>
       </div>
-      <form class="quote-form" id="quoteForm">
+
+      <form class="quote-form" id="quoteForm" novalidate>
         <div class="form-heading"><span>SEU ORÇAMENTO</span><small>Selecione uma ou mais opções</small></div>
         <div class="choice-group">
           <label class="choice"><input type="checkbox" name="product" value="c200" data-price="39.90"><span class="fake-check"></span><span class="choice-text"><b>Câmera interna Tapo C200</b><small>R$ 39,90/mês</small></span></label>
@@ -136,31 +210,44 @@
           <label class="choice"><input type="checkbox" name="product" value="alarme" data-price="189.90"><span class="fake-check"></span><span class="choice-text"><b>Kit Alarme Vegas (3 sensores)</b><small>R$ 189,90/mês</small></span></label>
           <label class="choice"><input type="checkbox" name="product" value="gps" data-price="79.90"><span class="fake-check"></span><span class="choice-text"><b>Rastreador GPS (somente CNPJ)</b><small>R$ 79,90/mês</small></span></label>
         </div>
-        <div class="sensor-row"><span>Sensores extras do alarme <small>R$ 10,00/mês por unidade</small></span><div class="quantity"><button type="button" id="minusSensor" aria-label="Diminuir sensores">−</button><output id="sensorCount">0</output><button type="button" id="plusSensor" aria-label="Adicionar sensores">+</button></div></div>
+
+        <div class="sensor-row"><span>Sensores extras do alarme <small>R$ 10,00/mês por unidade</small></span>
+          <div class="quantity"><button type="button" id="minusSensor" aria-label="Diminuir sensores">−</button><output id="sensorCount">0</output><button type="button" id="plusSensor" aria-label="Adicionar sensores">+</button></div>
+        </div>
+
         <div class="form-fields">
-          <label>Seu nome<input type="text" id="name" placeholder="Como podemos te chamar?" required></label>
-          <label>Seu WhatsApp<input type="tel" id="phone" placeholder="(24) 99999-9999" required></label>
+          <label>Seu nome<input type="text" id="name" placeholder="Como podemos te chamar?" autocomplete="name" required></label>
+          <label>Seu WhatsApp<input type="tel" id="phone" placeholder="(24) 99999-9999" autocomplete="tel" required></label>
           <label>Cidade / bairro<input type="text" id="city" placeholder="Ex.: Volta Redonda - Aterrado" required></label>
           <label>Tipo de imóvel<select id="property"><option value="">Selecione</option><option>Residência</option><option>Comércio</option><option>Empresa / Indústria</option><option>Condomínio</option><option>Frota / Veículos</option><option>Outro</option></select></label>
-          <label class="full-field">Observações<textarea id="notes" rows="3" placeholder="Conte um pouco mais sobre o que você precisa (opcional)"></textarea></label>
+          <label class="full">Observações<textarea id="notes" rows="3" placeholder="Conte um pouco mais sobre o que você precisa (opcional)"></textarea></label>
         </div>
+
         <div class="total-row"><span>Total mensal estimado <small>Valor sujeito à confirmação técnica</small></span><strong id="total">R$ 0,00<small>/mês</small></strong></div>
-        <button class="btn btn-submit" type="submit">Enviar orçamento pelo WhatsApp <span>↗</span></button>
+        <button class="btn btn-red btn-submit" type="submit">Enviar orçamento pelo WhatsApp <span>↗</span></button>
         <p class="privacy-note">Ao enviar, seus dados serão utilizados para que nossa equipe entre em contato sobre seu orçamento.</p>
       </form>
     </section>
 
-    <section class="coverage"><span class="coverage-icon">⌖</span><div><b>A Vegas atende sua região</b><p>Volta Redonda, Piraí, Niterói e cidades próximas. Consulte disponibilidade para sua localidade.</p></div><a href="https://wa.me/5524998235101" target="_blank" rel="noopener">Falar com a equipe →</a></section>
+    <section class="coverage">
+      <span class="coverage-ico">⌖</span>
+      <div><b>A Vegas atende sua região</b><p>Volta Redonda, Piraí, Niterói e cidades próximas. Consulte disponibilidade para sua localidade.</p></div>
+      <a href="https://wa.me/5524998235101" target="_blank" rel="noopener">Falar com a equipe →</a>
+    </section>
   </main>
 
   <footer class="footer">
-    <a class="brand footer-brand" href="#inicio"><span class="brand-mark">V</span><span>VEGAS <small>VIGILÂNCIA E SEGURANÇA</small></span></a>
-    <p>Proteção para o que realmente importa.</p>
-    <a href="https://wa.me/5524998235101" target="_blank" rel="noopener">(24) 99823-5101</a>
+    <div class="drift" aria-hidden="true"></div>
+    <a class="brand" href="#inicio" aria-label="Vegas Vigilância e Segurança - início"><img src="assets/vegas-wordmark.png" alt="Vegas Vigilância e Segurança" width="190" height="48"></a>
+    <p>Proteção inteligente para o que é importante. Boas festas!</p>
+    <a class="footer-phone" href="https://wa.me/5524998235101" target="_blank" rel="noopener">(24) 99823-5101</a>
     <small>© <span id="year"></span> Vegas Vigilância e Segurança. Todos os direitos reservados.</small>
   </footer>
 
-  <a class="floating-whatsapp" href="https://wa.me/5524998235101?text=Ol%C3%A1%2C%20vim%20pela%20promo%C3%A7%C3%A3o%20de%20Natal%20da%20Vegas!" target="_blank" rel="noopener" aria-label="Falar com a Vegas pelo WhatsApp">☏</a>
+  <a class="floating-whatsapp" href="https://wa.me/5524998235101?text=Ol%C3%A1%2C%20vim%20pela%20promo%C3%A7%C3%A3o%20de%20Natal%20da%20Vegas!" target="_blank" rel="noopener" aria-label="Falar com a Vegas pelo WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3 29l6.6-2a13 13 0 0 0 6.4 1.7c7.2 0 13-5.8 13-12.9S23.200 3 16 3Zm0 23.300c-2 0-3.900-.6-5.500-1.600l-.4-.2-3.900 1.100 1.100-3.800-.3-.4a10.300 10.300 0 0 1-1.700-5.600C5.300 10.100 10.100 5.500 16 5.500s10.700 4.600 10.700 10.300S21.900 26.300 16 26.300Zm5.900-7.700c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200l-1 1.200c-.2.200-.4.200-.7.100-1.900-.9-3.100-1.700-4.300-3.700-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.800 5.100 2.100.9 2.900.9 4 .8.600-.1 1.900-.8 2.200-1.500.3-.8.300-1.400.2-1.500-.1-.2-.3-.3-.6-.4Z"/></svg>
+  </a>
+
   <script src="script.js"></script>
 </body>
 </html>
