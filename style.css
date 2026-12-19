@@ -154,7 +154,7 @@ h1 em,h2 em{font-style:italic;background:var(--redgrad);-webkit-background-clip:
 .process{background:radial-gradient(ellipse 50% 60% at 15% 50%,rgba(60,100,190,.18),transparent 70%),var(--bg2)}
 .process-grid{max-width:var(--wrap);margin:0 auto;display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,6vw,80px);align-items:center}
 .video-wrap{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;clip-path:polygon(0 0,91% 0,100% 9%,100% 100%,9% 100%,0 91%);box-shadow:0 0 0 1px var(--line2);background:#000}
-.video-wrap video{width:100%;height:100%;object-fit:cover;display:block}
+.video-wrap img{width:100%;height:100%;object-fit:cover;object-position:35% 22%;display:block}
 .video-edge{position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(4,6,11,.85)),radial-gradient(ellipse at 50% 120%,rgba(217,32,47,.35),transparent 60%)}
 .video-badge{position:absolute;left:18px;bottom:18px;background:linear-gradient(180deg,#f0394a,#b8121c);font:700 11px var(--head);letter-spacing:2.4px;padding:8px 13px;border-radius:4px}
 .steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
